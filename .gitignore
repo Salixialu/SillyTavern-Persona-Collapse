@@ -11,4 +11,7 @@ pnpm-debug.log*
 
 auto-imports.d.ts
 components.d.ts
+<<<<<<< HEAD
 releases/
+=======
+>>>>>>> 544308b25e237580023b0a95e4421e500023d304
